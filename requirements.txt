@@ -1,0 +1,4 @@
+setuptools
+-e ../dwlabbasicpy/
+-r ./../dwlabbasicpy/requirements.txt
+
